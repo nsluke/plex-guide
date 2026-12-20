@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 450" fill="none">
+<title>A smiling box of popcorn wearing 3D glasses and holding a remote</title>
+<defs>
+  <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><circle cx="2" cy="2" r="1" fill="#201e19" opacity=".32"/></pattern>
+  <g id="spark" fill="#201e19"><path d="M0-24C2-7 5-3 18 0 5 2 3 6 0 24-3 6-6 3-18 0-5-3-2-7 0-24Z"/></g>
+  <g id="corn" stroke="#201e19" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#fff9e4" d="M-10 8C-25 7-21-12-10-10c2-15 25-11 23 3 15 2 8 24-5 18-6 11-17 6-18-3Z"/>
+    <path fill="#ffcb49" stroke="none" d="M-9 6c7 3 10-4 11-7 4 5 11 7 16 4-2 6-7 8-11 6-6 8-12 7-16-3Z"/>
+    <path d="M-5 1c4-2 8-1 10 3" stroke-width="2.4"/>
+  </g>
+</defs>
+<ellipse cx="282" cy="420" rx="179" ry="11" fill="#211e19"/>
+<circle cx="276" cy="226" r="180" fill="#ffbf37"/>
+<path d="M107 286a179 179 0 0 0 324 31c-113 56-248 47-324-31Z" fill="url(#dots)"/>
+<use href="#spark" transform="translate(77 258) scale(.94)"/>
+<use href="#spark" transform="translate(114 66) scale(.74)"/>
+<use href="#spark" transform="translate(423 66) scale(1.1)"/>
+<use href="#spark" transform="translate(503 310) scale(.58)"/>
+<use href="#spark" transform="translate(42 210) scale(.43)"/>
+<use href="#corn" transform="translate(353 32) rotate(20) scale(.76)"/>
+<use href="#corn" transform="translate(480 117) rotate(-18) scale(.9)"/>
+<use href="#corn" transform="translate(85 340) rotate(-22) scale(.85)"/>
+<g stroke="#201e19" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="m52 109-17-10m33-13-8-20m81 54 16-9m344 58 20-7m-9 25 19 2M386 42l10-13" stroke-width="3.8"/>
+  <!-- Rubber-hose arms and legs -->
+  <path d="M192 236Q122 269 103 190M366 209Q407 274 454 243M245 312Q250 362 188 376M320 302Q331 355 387 360" stroke-width="23"/>
+  <!-- Sneakers -->
+  <path fill="#fff8e9" d="m172 364 16-15 23 37-17 12Z"/>
+  <path fill="#ee5031" d="M188 414q-35-3-61-21-15-11 1-39 5-12 19-2l6 2q-5-38 23-43 24-4 24 19 0 15-19 33l23 25q8 9-16 26Z"/>
+  <path fill="#fff8e9" d="M128 354q5-9 11-6 0 25 38 45l24 9q-3 16-16 15-35-6-59-24-12-7 2-39Z"/>
+  <path d="m167 363 16-10m-4 22 12-9" stroke="#fff8e9" stroke-width="5"/>
+  <path d="M151 355q1 8 8 13M185 344l6-6" stroke-width="3"/>
+  <path fill="#fff8e9" d="m354 333 30 6-5 33-31-8Z"/>
+  <path d="m354 344 9 3m-11 5 9 3" stroke-width="2.6"/>
+  <path fill="#ee5031" d="M345 365q10-6 34-7 5-21 16-31 21-17 42-3 19 14 0 44-13 21-41 35-16 8-28-2Z"/>
+  <path fill="#fff8e9" d="M437 324q28 17 2 53-12 16-43 32-17 6-26-7l-6-8q29-2 54-32 18-20 19-38Z"/>
+  <path d="m383 349 15 4m-10-17 15 6" stroke="#fff8e9" stroke-width="5"/>
+  <path d="m406 395-5-6m14 0-5-5m15-3-6-5" stroke-width="2.6"/>
+  <!-- Waving glove -->
+  <g transform="rotate(-10 95 166)">
+    <path fill="#fff9e8" d="M76 194q-18-10-17-27-1-9 9-13l-12-31q-6-15 4-19 9-4 15 10l14 28 4-42q1-14 12-13 10 1 9 16l-4 43q25-10 27 5 2 9-14 18-1 21-19 27Z"/>
+    <path d="M70 155q14-12 28 11 5 10-3 14-9 4-17-10m10-16q12-13 23-8m12 23q-9-3-15 7" stroke-width="3.5"/>
+    <rect x="76" y="187" width="47" height="17" rx="8.5" fill="#fff9e8" transform="rotate(-10 99 196)"/>
+  </g>
+  <!-- Remote control and glove -->
+  <g transform="rotate(17 459 219)">
+    <rect x="420" y="225" width="17" height="48" rx="8.5" fill="#fff9e8"/>
+    <path fill="#fff9e8" d="M435 239q7-23 27-23l25 15-1 28q-16 21-49 2Z"/>
+    <rect x="441" y="149" width="44" height="109" rx="10" fill="#292724"/>
+    <path d="M446 229v-71h31" stroke-width="2" stroke="#605c51"/>
+    <circle cx="453" cy="161" r="4" stroke="none" fill="#fa6338"/>
+    <circle cx="463" cy="184" r="12" stroke="#fff8e9" stroke-width="3"/>
+    <path d="M460 179v10l8-5Z" fill="#fff8e9" stroke="none"/>
+    <path d="M454 205h4m10 0h4m-18 9h4m10 0h4" stroke="#fff8e9" stroke-width="4"/>
+    <path fill="#fff9e8" d="M435 236q-1-22 14-24 14-2 13 7 0 5-8 10 8 9 3 17"/>
+    <path fill="#fff9e8" d="M490 225q9 3 5 13 7 8-2 15-11 7-19 0-7-5 0-12-8-6-2-13-7-6-1-12 18-12 24-2 3 6-5 11Z"/>
+    <path d="M472 228q11 1 18-3m-16 16q8 2 16-2" stroke-width="3"/>
+  </g>
+  <!-- Popcorn carton -->
+  <g transform="rotate(-8 270 210)">
+    <path fill="#fff8df" d="M172 167q-23-13-6-35-11-28 15-34-1-34 32-30 11-30 45-20 21-31 52-4 33-14 43 22 31-1 31 29 23 12 6 35 24 20-5 40Z"/>
+    <path fill="#ffda76" stroke="none" d="M164 142q10 6 23-1 1-24 26-25 8-19 27-11-4 24 22 21 12-11 30-3 2-10 22-13 10 7 10 14 17-23 42-6 20 3 20-15 11 12 0 28 17 9 4 31l-208 11Z"/>
+    <g stroke-width="3.8">
+      <path d="M181 98q9-4 16 3m16-33q12 2 16 15m29-35q9 3 12 13m40-17q-7 3-9 10m52 12q-12-2-17 10m48 19q-9-4-16 0m22 35q-8 5-15 4"/>
+      <path d="M201 130q-6-18 14-19 2-13 14-14m20-7q10-21 29-11 18-16 32 1m-38 29q14-11 26 1m24 6q-4-13 9-17 5-14 20-6M245 139q-4-11 6-15"/>
+      <path d="M280 71q1 6 8 9m-73 31 8 6m108-18q6 0 9 6" stroke-width="3"/>
+    </g>
+    <path fill="#fff9e8" d="M159 152h229l-32 171q-82 20-165-1Z"/>
+    <path fill="#ed4d31" stroke="none" d="m162 155 22 2 24 166-15-3Zm43 0h25l12 173-22-2Zm52 0h29l-2 176h-22Zm52 0h28l-14 172-22 3Zm52 0h24l-31 166-15 4Z"/>
+    <path d="M172 215q101 16 203-1l-8 48q-95 19-186 0Z" fill="#fff9e8" stroke="none"/>
+    <path d="M169 202q111 18 209-1l-9 52q-95 25-190 2Z" fill="#fff9e8" stroke="none"/>
+    <path d="M377 173q-20 109-64 155l42-6Z" fill="url(#dots)" stroke="none"/>
+    <path d="M159 152h229l-32 171q-82 20-165-1Z"/>
+    <path d="M156 145q117 11 234 0c10-1 8 19 1 20q-117 12-235 0c-8-1-10-21 0-20Z" fill="#fff8e8"/>
+    <path d="M248 232q24 12 57-2-14 42-40 25-10-7-17-23Z" fill="#211e19"/>
+    <path d="M264 251q11-12 26-3-10 16-26 3Z" fill="#f4735a" stroke-width="2.6"/>
+    <path d="M241 235q2-7 12-8m47-1q8-1 11 6" stroke-width="3.4"/>
+    <path d="m206 236 4-7m3 9 5-8m121 6 4-8m4 6 4-8" stroke="#ed4d31" stroke-width="3"/>
+    <!-- 3D glasses -->
+    <path fill="#201e19" d="M151 169q53-6 101 2l22 4 24-4q43-6 96-2l-4 17-10 4-8 22q-5 8-44 8-36 0-41-10l-7-17q-5-6-12 0l-7 17q-5 10-42 10-37 0-42-8l-9-23-14-4Z"/>
+    <path fill="#ff654c" d="M181 180q37-5 76 3l-8 23q-30 7-61 0Z" stroke-width="3"/>
+    <path fill="#61cdd6" d="M292 183q37-8 76-3l-8 26q-30 7-60 0Z" stroke-width="3"/>
+    <path d="m201 202 14-18m-4 19 9-12m87 12 14-18m-4 18 9-12" stroke="#fff9ee" stroke-width="4"/>
+  </g>
+  <path d="M128 314q-9 6-12 18m6-30q-18 10-21 22m362 24q0 13-9 24" stroke-width="3.5"/>
+</g>
+</svg>

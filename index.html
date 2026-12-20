@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6df">
+  <meta name="description" content="Got an invite to Luke’s Plex? Accept it, connect your favorite device, and start watching. Find out how to request titles and see your viewing history.">
+  <meta name="robots" content="noindex, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="You’re invited to Luke’s Plex">
+  <meta property="og:description" content="Three quick steps from the invite email to your first movie.">
+  <title>Luke’s Plex • Your guest guide</title>
+  <link rel="icon" href="ticket.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+  <script src="guide.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#setup">Skip to setup</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="tv" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8"/></symbol>
+    <symbol id="mobile" viewBox="0 0 24 24"><rect x="5.5" y="1.7" width="13" height="20.6" rx="2.5"/><path d="M11 18.8h2"/></symbol>
+    <symbol id="laptop" viewBox="0 0 24 24"><path d="M4 16V5q0-1 1-1h14q1 0 1 1v11M2 16h20l-1 4H3Z"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21c-3-3-10-7-10-13a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 6-7 10-10 13Z"/></symbol>
+    <symbol id="bars" viewBox="0 0 24 24"><path d="M4 20V9h4v11Zm6 0V3h4v17Zm6 0v-8h4v8Z"/></symbol>
+    <symbol id="clap" viewBox="0 0 24 24"><path d="M3 10h18v11H3zM3 10 2 6l18-4 1 4ZM6 5l4 3m3-5 4 3M3 14h18M9 10l-3 4m10-4-3 4"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H3v13h2"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap navrow">
+      <a class="brand" href="#top"><img src="ticket.svg" alt="" width="45" height="40">Luke’s Plex</a>
+      <nav aria-label="Guide sections"><a href="#setup">Setup</a><a href="#requests">Requests</a><a href="#stats">Viewing stats</a><a href="#help">Help</a></nav>
+      <a class="button dark" href="https://app.plex.tv/desktop/">Open Plex <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hello">
+      <div class="wrap intro">
+        <div class="welcome">
+          <div class="kicker"><span aria-hidden="true">★</span> You’re invited <span aria-hidden="true">★</span></div>
+          <h1 id="hello">Movie night<br>starts here<span>.</span></h1>
+          <p>Welcome to my Plex server! Grab your invite email and I’ll walk you through playing your first movie or show.</p>
+          <div class="actions"><a href="#setup" class="button start">Get started <svg aria-hidden="true"><use href="#down"/></svg></a>
+            <span class="included"><svg aria-hidden="true"><use href="#check"/></svg>My Plex Pass covers you</span>
+          </div>
+        </div>
+        <img class="mascot" src="popcorn.svg" width="560" height="450" alt="" fetchpriority="high">
+      </div>
+    </section>
+    <section class="wrap setup" id="setup" aria-labelledby="setup-title">
+      <div class="sectionhead">
+        <div><h2 id="setup-title">Start watching</h2><p>Pick the device you’ll be watching on.</p></div>
+        <div class="devices" role="group" aria-label="Watching on" hidden>
+          <button type="button" data-choice="tv" aria-pressed="true"><svg aria-hidden="true"><use href="#tv"/></svg>TV</button>
+          <button type="button" data-choice="phone" aria-pressed="false"><svg aria-hidden="true"><use href="#mobile"/></svg>Phone or tablet</button>
+          <button type="button" data-choice="web" aria-pressed="false"><svg aria-hidden="true"><use href="#laptop"/></svg>Computer</button>
+        </div>
+      </div>
+      <div class="visually-hidden" aria-live="polite" id="device-news"></div>
+      <ol class="steps">
+        <li>
+          <h3>Accept your invite</h3>
+          <p>On your phone or computer, open the email from Plex and select <strong>Accept Invitation</strong>. Sign in or create a free account using the email I invited.</p>
+          <p>Already signed in? Make sure it’s the right account.</p>
+          <a href="#invite-help" class="textlink">Can’t find the email?</a>
+        </li>
+        <li>
+          <div data-for="tv">
+            <h3>Connect your TV</h3>
+            <p>Install <strong>Plex</strong> from your TV or streaming stick’s app store. Open it and select <strong>Sign In</strong>.</p>
+            <p>When a code appears, visit <strong>plex.tv/link</strong> on your phone. Sign in with the same account and enter the code from your TV.</p>
+            <a href="https://plex.tv/link" class="textlink">Link your TV <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+          <div data-for="phone">
+            <h3>Get the Plex app</h3>
+            <p>On your phone or tablet, install <strong>Plex</strong> from the App Store or Google Play. Open the app and tap <strong>Sign In</strong>.</p>
+            <p>Use the same account and sign-in method you used to accept the invitation.</p>
+            <a class="textlink" href="https://www.plex.tv/apps-devices/">Find the Plex app <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+          <div data-for="web">
+            <h3>Open Plex in a browser</h3>
+            <p>Go to <strong>app.plex.tv</strong> on your computer. Sign in with the account you used to accept the invitation.</p>
+            <p>You can watch right in the browser. You don’t need to install Plex Media Server.</p>
+            <a class="textlink" href="https://app.plex.tv/desktop/">Open Plex Web <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </li>
+        <li>
+          <h3>Find a title and play</h3>
+          <p data-for="tv">Open <strong>Libraries</strong> or <strong>My Libraries</strong>. If your TV has a sidebar instead, select <strong>More</strong> to see all sources.</p>
+          <p data-for="phone">Tap <strong>Libraries</strong>, then open the library picker at the top left. Look under <strong>My Libraries</strong> for the server.</p>
+          <p data-for="web">Open the left sidebar. Select <strong>More</strong> to see all servers and their shared libraries.</p>
+          <p>Under <strong>luke-server</strong>, choose <strong>Movies</strong> or <strong>TV Shows</strong>, pick a title, and press <strong>Play</strong>.</p>
+          <a class="textlink" href="#library-help">Only seeing free shows?</a>
+        </li>
+      </ol>
+      <div class="tip"><svg aria-hidden="true"><use href="#clap"/></svg><p><strong>One tip for next time</strong> &nbsp; Favorite or pin my libraries so they’re easier to find when you reopen Plex.</p></div>
+    </section>
+    <div class="extras">
+      <div class="wrap pair">
+        <section id="requests" aria-labelledby="request-title">
+          <div class="badge"><svg aria-hidden="true"><use href="#heart"/></svg></div>
+          <h2 id="request-title">Request a title</h2>
+          <p>Missing a movie or show? For now, message me the title and year. For TV, include the season or episode you want.</p>
+          <button class="copy" type="button" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy a request template</span></button>
+          <p class="copy-status" role="status"></p>
+          <details id="auto">
+            <summary>Automatic Watchlist requests</summary>
+            <p><strong>Coming later.</strong> Adding a title to your Plex Watchlist saves it for you. It won’t send me a request yet.</p>
+            <p>Once I send you a Seerr link and enable auto-requests for your account, here’s how to turn them on.</p>
+            <ol>
+              <li>Open my Seerr link and sign in with your Plex account.</li>
+              <li>Open your profile settings and choose <strong>General</strong>. Switch on <strong>Auto-Request Movies</strong>, <strong>Auto-Request Series</strong>, or both.</li>
+              <li>In Plex, search for a title and choose <strong>Add to Watchlist</strong>. Check <strong>Requests</strong> in Seerr to see its status.</li>
+            </ol>
+            <p>A request may need approval. It doesn’t mean the title is ready to watch.</p>
+            <a class="textlink" href="https://docs.seerr.dev/using-seerr/plex/watchlist-auto-request/">Seerr’s Watchlist guide <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </details>
+        </section>
+        <section id="stats" aria-labelledby="stats-title">
+          <div class="badge"><svg aria-hidden="true"><use href="#bars"/></svg></div>
+          <h2 id="stats-title">See your viewing stats</h2>
+          <p>In Plex Web, select your avatar, open <strong>Profile</strong>, and look for <strong>Watch History</strong>. If titles from my server are missing, check your sync setting below.</p>
+          <a class="textlink" href="https://app.plex.tv/desktop/">Open Plex Web <svg aria-hidden="true"><use href="#out"/></svg></a>
+          <details id="history">
+            <summary>Include what you watch here</summary>
+            <p>To include my library in your Plex profile, open <strong>Settings → Account</strong> in Plex Web and turn on <strong>Sync My Watch State and Ratings</strong>.</p>
+            <p>This optional setting syncs your activity with your Plex account across servers. Review <strong>Profile → Privacy Settings</strong> to choose who can see it.</p>
+            <p>Even with sync off, I can see your Plex username and what you play on my server.</p>
+            <a class="textlink" href="https://support.plex.tv/articles/sync-watch-state-and-ratings/">How syncing works <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </details>
+          <details>
+            <summary>Play counts and watch time</summary>
+            <p>For a breakdown of time spent watching on my server, ask me for guest access to <strong>Tautulli</strong>. It uses a separate link that I’ll share privately when available.</p>
+            <p>Use <strong>Sign in with Plex</strong> on that page. Open your user page for play counts and watch time, or <strong>History</strong> for individual sessions.</p>
+          </details>
+        </section>
+      </div>
+    </div>
+    <section class="wrap faq" id="help" aria-labelledby="help-title">
+      <div><h2 id="help-title">Need a hand?</h2><p>If you’re stuck, message me with your device, the title, and what you see. Keep passwords and TV codes private.</p><p class="signed">— Luke</p></div>
+      <div>
+        <details id="invite-help"><summary>I can’t find the invitation.</summary>
+          <p>Check spam, then sign in to <a href="https://app.plex.tv/desktop/">Plex Web</a>. Go to <strong>Settings → Manage Library Access → Library Invitations Received</strong> and accept my invite. A friend request alone doesn’t give you library access.</p>
+          <p>If there’s no pending invite, send me your Plex username privately so I can check where it went.</p>
+        </details>
+        <details id="library-help"><summary>Where are Luke’s movies and shows?</summary>
+          <p>Plex has its own free, ad-supported catalog. Open <strong>Libraries</strong> or <strong>More</strong> and pick the library under <strong>luke-server</strong>. If you searched for a title, choose my server as the source.</p>
+          <p>If you don’t see my server, check the account you signed in with and reopen the app. Message me if the server shows as offline.</p>
+        </details>
+        <details><summary>Do I have to pay?</summary>
+          <p>You can use a free Plex account. My Plex Pass covers remote video playback from my server. If you see a payment prompt, check that you chose a title on <strong>luke-server</strong> and message me before paying.</p>
+          <a class="textlink" href="https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/">Plex’s playback rules <svg aria-hidden="true"><use href="#out"/></svg></a>
+        </details>
+        <details><summary>The TV code doesn’t work.</summary>
+          <p>On your phone, open <a href="https://plex.tv/link">plex.tv/link</a> and check that you’re signed in to the invited account. Start sign-in again on your TV to get a fresh code. Only enter it on Plex’s site.</p>
+        </details>
+        <details><summary>Playback keeps buffering.</summary>
+          <p>Try a stronger Wi-Fi connection or Ethernet. In the player’s quality menu, try <strong>Original</strong> on a fast connection, or a lower quality if the stream keeps pausing. If only one title fails, tell me which one.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="#top"><img src="ticket.svg" width="38" height="34" alt="">Luke’s Plex</a><span>A personal guide for friends and family</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
