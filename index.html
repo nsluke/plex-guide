@@ -102,20 +102,25 @@
         <section id="requests" aria-labelledby="request-title">
           <div class="badge"><svg aria-hidden="true"><use href="#heart"/></svg></div>
           <h2 id="request-title">Request a title</h2>
-          <p>Missing a movie or show? For now, message me the title and year. For TV, include the season or episode you want.</p>
-          <button class="copy" type="button" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy a request template</span></button>
-          <p class="copy-status" role="status"></p>
+          <p>Sign in to <strong>Seerr</strong> with the Plex account you used to accept my invite. Search for a movie or show, choose <strong>Request</strong>, pick any seasons you want, and confirm.</p>
+          <a class="textlink" href="https://requests.nsluke.org/">Open Seerr <svg aria-hidden="true"><use href="#out"/></svg></a>
+          <p>I review requests before they go through. Track yours under <strong>Requests</strong> in Seerr. Once the title appears in my Plex library, you can watch it.</p>
           <details id="auto">
             <summary>Automatic Watchlist requests</summary>
-            <p><strong>Coming later.</strong> Adding a title to your Plex Watchlist saves it for you. It won’t send me a request yet.</p>
-            <p>Once I send you a Seerr link and enable auto-requests for your account, here’s how to turn them on.</p>
+            <p>Want to request titles straight from Plex? Turn this on once for movies, shows, or both. Leave it off if you only want to use your Watchlist as a bookmark.</p>
             <ol>
-              <li>Open my Seerr link and sign in with your Plex account.</li>
-              <li>Open your profile settings and choose <strong>General</strong>. Switch on <strong>Auto-Request Movies</strong>, <strong>Auto-Request Series</strong>, or both.</li>
-              <li>In Plex, search for a title and choose <strong>Add to Watchlist</strong>. Check <strong>Requests</strong> in Seerr to see its status.</li>
+              <li>Sign in to <a href="https://requests.nsluke.org/">Seerr</a> with the same Plex account you use to watch.</li>
+              <li>Open your profile settings and choose <strong>General</strong>. Turn on <strong>Auto-Request Movies</strong>, <strong>Auto-Request Series</strong>, or both, then save your changes.</li>
+              <li>In Plex, find a title and choose <strong>Add to Watchlist</strong>. Give it a few minutes, then check <strong>Requests</strong> in Seerr.</li>
             </ol>
-            <p>A request may need approval. It doesn’t mean the title is ready to watch.</p>
+            <p>Seerr skips titles already in my library. I still approve Watchlist requests. If the switches are missing, ask me to check your account.</p>
             <a class="textlink" href="https://docs.seerr.dev/using-seerr/plex/watchlist-auto-request/">Seerr’s Watchlist guide <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </details>
+          <details>
+            <summary>Can’t send a request?</summary>
+            <p>Message me the title and year. For TV, include the season or episode you want.</p>
+            <button class="copy" type="button" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy a request template</span></button>
+            <p class="copy-status" role="status"></p>
           </details>
         </section>
         <section id="stats" aria-labelledby="stats-title">
